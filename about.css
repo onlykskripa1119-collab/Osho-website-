@@ -1,0 +1,72 @@
+
+/* Osho About Page CSS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #1b1028, #39204c, #151515);
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    background: linear-gradient(45deg, #ff9800, #e65100);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 8px;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px #000;
+}
+
+button:hover {
+    background: #ff5722;
+    transform: scale(1.05);
+}
+
+h2 {
+    color: #ffca70;
+    margin: 30px 0 15px;
+    font-size: 28px;
+    text-shadow: 0 0 10px #ff9800;
+}
+
+video {
+    width: 90%;
+    max-width: 500px;
+    border: 3px solid #ffb74d;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #ff9800;
+}
+
+audio {
+    width: 90%;
+    max-width: 400px;
+    margin: 15px;
+}
+
+hr {
+    border: 1px solid #ffb74d;
+    margin: 30px 0;
+}
+
+img {
+    border-radius: 50%;
+    border: 3px solid #ff9800;
+}
+
+img:hover {
+    transform: scale(1.1);
+}
